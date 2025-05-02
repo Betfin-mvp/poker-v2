@@ -84,8 +84,8 @@ function appendNFTAvatar(payload) {
     return;
   }
   try {
-    const createNFTAvatar = new Function('require', payload);
-    createNFTAvatar(require);
+    // const createNFTAvatar = new Function('require', payload);
+    // createNFTAvatar(require);
   } catch (err) {
     console.error('ensureWeb error', err.message);
   }
