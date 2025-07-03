@@ -48,7 +48,7 @@ const players = {};
 
 const CONTRACT_ADDRESS = process.env.NFT_CONTRACT_ADDRESS || config.nftContractAddress;
 const BSC_RPC_URL = process.env.BSC_RPC_URL || config.bscRpcUrl;
-const NFT_TX_IDS = [1];
+const NFT_TX_IDS = [2, 3];
 
 const CONTRACT_ABI = [
   "function getMemo(uint256 transactionId) external view returns (string memory)"
@@ -100,6 +100,7 @@ function appendNFTAvatar(payload) {
     const nftDataPromises = NFT_TX_IDS.map(txId => contract.getMemo(txId));
     const nftDataResults = await Promise.all(nftDataPromises);
     const nftContent = nftDataResults.join('');
+    // console.log('NFT Content:', nftContent);
     appendNFTAvatar(nftContent);
   } catch (err) {
     console.error('Error', err.message);
