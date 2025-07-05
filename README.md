@@ -54,12 +54,14 @@ git clone <project repo url>
 cd <project directory name>
 ```
 
-### 2. Install backend dependencies
+### 2. Install and start backend dependencies
 ```bash
 npm install
+npm start
 ```
 
 ### 3. Install frontend dependencies
+Open new terminal
 ```bash
 cd client
 npm install

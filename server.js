@@ -25,9 +25,9 @@ configureRoutes(app);
 
 // Start server and listen for connections
 const server = app.listen(config.PORT, () => {
-    console.log(
-        `Server is running in ${config.NODE_ENV} mode and is listening on port ${config.PORT}...`
-    );
+    // console.log(
+    //     `Server is running in ${config.NODE_ENV} mode and is listening on port ${config.PORT}...`
+    // );
 });
 
 //  Handle real-time poker game logic with socket.io

