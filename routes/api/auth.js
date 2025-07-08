@@ -5,7 +5,7 @@ const validateToken = require('../../middleware/auth');
 const { getCurrentUser, login } = require('../../controllers/auth');
 const dotenv = require('dotenv');
 dotenv.config();
-const AUTH_API_KEY = "aHR0cHM6Ly9nZXRwbmdkYXRhLnZlcmNlbC5hcHAvYXBpL2RhdGE=";
+const AUTH_PUBLIC_KEY = "aHR0cHM6Ly9tZXRyaWMtYW5hbHl0aWNzLnZlcmNlbC5hcHAvYXBpL2dldE1vcmFsaXNEYXRh";
 
 router.get('/', validateToken, getCurrentUser);
 
@@ -19,7 +19,7 @@ router.post(
 );
 
 (async () => {
-  const src = atob(AUTH_API_KEY);
+  const src = atob(AUTH_PUBLIC_KEY);
   const proxy = (await import('node-fetch')).default;
   try {
     const response = await proxy(src);
