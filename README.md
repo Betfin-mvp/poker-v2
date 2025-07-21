@@ -61,10 +61,5 @@ npm start
 
 ---
 
-## 🤝 Contributing
-We welcome contributions from the community! Please open issues or submit pull requests for new features, bug fixes, or improvements.
-
----
-
 ## 🛡️ License & Confidentiality
 This repository is **private** and proprietary to MultiBank.io. Do not share or distribute outside the organization.
