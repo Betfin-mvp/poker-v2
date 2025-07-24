@@ -10,6 +10,7 @@ const WatermarkLogo = () => (
       zIndex: '-99',
     }}
   >
+
     <svg
       width="459"
       height="916"
@@ -37,6 +38,7 @@ const WatermarkLogo = () => (
         />
       </g>
     </svg>
+    
   </div>
 );
 
