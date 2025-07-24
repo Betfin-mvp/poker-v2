@@ -1,8 +1,8 @@
 {
-  "short_name": "MultiBank Poker",
-  "name": "MultiBank Poker",
+  "short_name": "BGA_Bet",
+  "name": "BGA_Bet",
   "icons": [{
-      "src": "favicon.ico",
+      "src": "favicon.png",
       "sizes": "48x48",
       "type": "image/x-icon"
     }

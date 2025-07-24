@@ -1,11 +1,15 @@
-# <img src="client/src/assets/img/logo-icon.png" alt="MultiBank.io Logo" width="48" style="vertical-align:middle;"/> MultiBank.io – GameFi Platform V2
+#  Betfin Poker Game
 
 ## Next-Generation Crypto Poker Platform
 
-**MultiBank.io** is the next leap in blockchain gaming, brought to you by [MultiBank Group](https://multibankfx.com/)—one of the world's largest financial derivatives brokers ($18B+ daily trading volume, regulated in 20+ jurisdictions).
+Betfin Poker is a blockchain-powered gaming platform that brings competitive poker into the Web3 ecosystem. 
+Players can join poker tables, compete for rewards, and engage with a decentralized staking economy. 
+Built on EVM-compatible chains, Betfin Poker combines skill-based gameplay, smart contract security, and community-driven incentives.
 
-> **Revolutionizing Web3 GameFi:**
-> Play, earn, and own your experience in a decentralized poker ecosystem. Host, join, and spectate games while earning real crypto rewards via our Play-to-Earn (P2E) model. Enjoy traditional poker mechanics fused with Web3 innovations: token staking, NFT avatars, and on-chain game logic for a fair, transparent, and rewarding experience.
+---
+
+![](client/src/assets/game/First-background.jpg)
+
 ---
 
 ##  Features
@@ -19,27 +23,35 @@
 
 ---
 
+## Project Structure
 
-| Poker Table | NFT Avatars |
-|:-----------:|:-----------:|
-| ![Table](client/src/assets/game/table.webp) | ![Avatar](client/src/assets/game/avatar.png) |
+### Frontend & Player Dashboard
+
+* React + Next.js – Responsive UI for game tables, player stats, and staking dashboards.
+* Real-Time Interactions – WebSocket integration for instant game updates.
+* Wallet-Connected Experience – Players interact directly with their crypto wallets for game actions and payouts.
+
+### Admin & Game Operations Panel
+
+* Admins can create and manage poker tables, set buy-in limits, and configure blind structures.
+* Real-time tracking of active games, player activity, and transaction histories.
+* Tools to detect collusion or cheating behaviors, ensuring a fair gaming environment.
+
+### Backend (Microservices)
+
+* Node.js + Express.js – Handles game matchmaking, session management, and player authentication.
+* Golang Modules – For high-performance poker engine logic and concurrency handling.
+* Blockchain Integration – Ethers.js and Web3.js for wallet connections and smart contract calls.
+* Real-time data delivery for game states, betting actions, and chat features.
 
 ---
 
-## Tech Stack
-- **Frontend**: React, Bootstrap, Styled Components, Socket.io
-- **Backend**: Node.js, Express, MongoDB, Socket.io
-- **Blockchain**: Ethers.js, NFT integration (coming soon)
-- **Security**: Helmet, CORS, Rate Limiting, XSS Protection
-
----
-
-## Quick Start
+## Getting Started
 
 ### 1. Clone the repository
 ```bash
-git clone <private-repo-url>
-cd multibank-crypto-game
+git clone <project repo url>
+cd <project directory name>
 ```
 
 ### 2. Install backend dependencies
@@ -61,5 +73,6 @@ npm start
 
 ---
 
-## 🛡️ License & Confidentiality
-This repository is **private** and proprietary to MultiBank.io. Do not share or distribute outside the organization.
+## 🛡️ License
+
+This project is licensed under the **ISC License**.
