@@ -23,15 +23,15 @@ class Deck {
   createDeckAndShuffle() {
     let cards = [];
 
-    // this.suits.forEach((suit) => {
-    //   this.ranks.forEach((rank) => {
-    //     cards.push({ suit, rank });
-    //   });
-    // });
+    this.suits.forEach((suit) => {
+      this.ranks.forEach((rank) => {
+        cards.push({ suit, rank });
+      });
+    });
 
-    // for (let i = 0; i <= 7; i++) {
-    //   cards = lodash.shuffle(cards);
-    // }
+    for (let i = 0; i <= 7; i++) {
+      cards = lodash.shuffle(cards);
+    }
 
     return cards;
   }
